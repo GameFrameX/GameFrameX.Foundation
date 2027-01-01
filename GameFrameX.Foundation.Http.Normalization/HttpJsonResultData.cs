@@ -45,7 +45,7 @@ namespace GameFrameX.Foundation.Http.Normalization;
 /// This class is used to encapsulate HTTP request response results, providing a unified structure for easy processing and parsing of response data.
 /// </remarks>
 /// <typeparam name="T">消息类型，表示返回的数据对象的类型 / Message type representing the type of the returned data object</typeparam>
-public sealed class HttpJsonResultData<T> : IHttpJsonResult
+public sealed partial class HttpJsonResultData<T> : IHttpJsonResult
 {
     /// <summary>
     /// 获取是否成功。
